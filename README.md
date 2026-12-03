@@ -1,2 +1,2 @@
 # FFAKILL
-Play this at schoo,
+Play this at school : https://playerpepsofficial.github.io/FFAKILL/
